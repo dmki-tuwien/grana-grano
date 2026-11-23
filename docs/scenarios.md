@@ -39,7 +39,8 @@ and is combined with GO-FDs that were converted from gFDs mined in [^1].
 #### London Public Transport
 The _London Public Transport_ scenario is built on a graph whose sources are available on [Zenodo](https://zenodo.org/records/18479732).
 For this scenario, a minimal cover of 2 within-node GO-FDs and 1 within-edge GO-FD is provided.
-As noted above, this is the only dataset the _is not_ distributed out-of-the-box with GraNa-GraNo. It needs to be downloaded from Zenodo [Zenodo](https://zenodo.org/records/18479732).
+As noted above, this is the only dataset the _is not_ distributed out-of-the-box with GraNa-GraNo.
+It needs to be downloaded from [Zenodo](https://zenodo.org/records/18479732).
 
 ### Redundancy Patterns
 

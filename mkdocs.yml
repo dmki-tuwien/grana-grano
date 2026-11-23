@@ -8,6 +8,7 @@ theme:
     - content.footnote.tooltips
   icon:
     repo: fontawesome/brands/github
+copyright: Copyright &copy; 2026 <a href="https://johannes.schrott.onl">Johannes Schrott</a>, <a href="https://dmki-tuwien.github.io">DMKI Lab</a>, <a href="https://tuwien.ac.at">TU Wien</a>
 repo_url: https://github.com/dmki-tuwien/grana-grano
 markdown_extensions:
   - abbr
